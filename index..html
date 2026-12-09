@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Purvika Kolli's portfolio — B.Tech student in Productive Engineering with AI at SRM University-AP." />
+  <title>Purvika Kolli | Student Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a2e;
+      --text: #edf2ff;
+      --muted: #aab5ce;
+      --accent: #78a6ff;
+      --accent2: #8be9d0;
+      --line: rgba(255,255,255,.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at 80% 0%, #1b2c50 0, transparent 32%), var(--bg);
+      color: var(--text); line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1080px, 90%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11,16,32,.86); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .logo { font-weight: 800; letter-spacing: .5px; font-size: 1.1rem; }
+    .logo span { color: var(--accent2); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 22px; color: var(--muted); font-size: .92rem; }
+    .nav-links a:hover { color: var(--accent2); }
+    .hero { min-height: 78vh; display: grid; align-items: center; padding: 80px 0; }
+    .eyebrow { color: var(--accent2); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.08; margin: 14px 0 18px; letter-spacing: -2px; }
+    h1 span { color: var(--accent); }
+    .intro { color: var(--muted); max-width: 650px; font-size: 1.12rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+    .btn { display: inline-block; padding: 11px 19px; border-radius: 10px; font-weight: 700; border: 1px solid var(--accent); transition: .2s; }
+    .btn.primary { background: var(--accent); color: #081126; }
+    .btn:hover { transform: translateY(-2px); }
+    section { padding: 76px 0; }
+    .section-title { font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 12px; }
+    .section-lead { color: var(--muted); margin-bottom: 30px; max-width: 650px; }
+    .about-grid, .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: rgba(18,26,46,.88); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+    .card h3 { margin-bottom: 9px; }
+    .card p { color: var(--muted); }
+    .skills { display: flex; flex-wrap: wrap; gap: 11px; }
+    .skill { padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: #dce7ff; }
+    .project-card { display: flex; flex-direction: column; gap: 10px; }
+    .project-card p { color: var(--muted); }
+    .project-tag { color: var(--accent2) !important; font-size: .9rem; font-weight: 700; }
+    .edu-meta { color: var(--accent2) !important; font-size: .92rem; margin-bottom: 7px; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 18px; }
+    footer { border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); text-align: center; font-size: .9rem; }
+    @media (max-width: 700px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 15px 0; }
+      .nav-links { gap: 13px; }
+      .about-grid, .cards { grid-template-columns: 1fr; }
+      .hero { min-height: 68vh; padding: 65px 0; }
+      section { padding: 58px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="logo" href="#home">Purvika<span> Kolli.</span></a>
+      <div class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div>
+        <p class="eyebrow">B.Tech Student · Aspiring Software Developer</p>
+        <h1>Hi, I'm <span>Purvika Kolli</span>.</h1>
+        <p class="intro">A Productive Engineering with AI student at SRM University-AP, passionate about technology, programming, and building projects that solve real-world problems.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View My Projects</a>
+          <a class="btn" href="#contact">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-lead">A little about who I am and what I’m working towards.</p>
+      <div class="about-grid">
+        <article class="card">
+          <h3>Who I Am</h3>
+          <p>Hi, I’m Purvika Kolli, currently pursuing a Bachelor of Technology (B.Tech) in Productive Engineering with AI at SRM University. I am passionate about technology, programming, and software development. I enjoy learning new skills, exploring innovative ideas, and building projects that solve real-world problems.</p>
+        </article>
+        <article class="card">
+          <h3>My Goal</h3>
+          <p>My goal is to strengthen my technical skills, improve my programming knowledge, and gain practical experience through internships. I aspire to secure a paid internship at a product-based company in my second year and become a successful software developer.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-lead">Technical skills and tools I’m developing.</p>
+      <div class="skills">
+        <span class="skill">C</span>
+        <span class="skill">C++</span>
+        <span class="skill">Python</span>
+        <span class="skill">Git</span>
+        <span class="skill">GitHub</span>
+        <span class="skill">Problem Solving</span>
+      </div>
+    </section>
+
+    <section class="container" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-lead">A selection of projects I have worked on.</p>
+      <div class="cards">
+        <article class="card project-card">
+          <h3>To-Do List App</h3>
+          <p>A task-organizing application designed to help users keep track of their activities and manage everyday tasks.</p>
+          <p class="project-tag">Personal Project</p>
+        </article>
+        <article class="card project-card">
+          <h3>Simple AI Chatbot</h3>
+          <p>A beginner-friendly chatbot project exploring conversational interaction and basic AI concepts.</p>
+          <p class="project-tag">AI Project</p>
+        </article>
+        <article class="card project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive website to introduce my background, highlight my skills, and present my projects.</p>
+          <p class="project-tag">HTML · CSS · JavaScript</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="card">
+        <p class="edu-meta">2026 – 2030</p>
+        <h3>Bachelor of Technology (B.Tech)</h3>
+        <p>Productive Engineering with AI</p>
+        <p>SRM University-AP</p>
+      </div>
+    </section>
+
+    <section class="container" id="contact">
+      <h2 class="section-title">Let’s Connect</h2>
+      <p class="section-lead">I’m interested in learning opportunities, internships and collaborative projects.</p>
+      <div class="card">
+        <p>Email: <a href="mailto:kollipurvika12@gmail.com" style="color:var(--accent2)">kollipurvika12@gmail.com</a></p>
+        <div class="contact-links">
+          <a class="btn primary" href="mailto:kollipurvika12@gmail.com">Send Me an Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© <span id="year"></span> Purvika Kolli · Built with HTML, CSS & JavaScript.</div></footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
